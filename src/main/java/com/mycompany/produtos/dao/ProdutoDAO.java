@@ -4,7 +4,7 @@ import com.mycompany.produtos.model.Produto;
 import java.util.ArrayList;
 
 public class ProdutoDAO {
-    // O ArrayList estático garante que os dados não sumam ao trocar de tela
+    
     private static ArrayList<Produto> listaProdutos = new ArrayList<>();
 
     public void salvar(Produto p) {
